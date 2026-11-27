@@ -1,6 +1,18 @@
 # Sagamosa-for-ERM-2
 Ports the Heroes 3 Wog mod Sagamosa to ERA 3
 
+Note:
+
+The game may run much much slower with debugging on. To turn it off:
+
+Open heroes3.ini in your game folder (the one with h3era.exe).
+Find these two lines and set both to 0:
+Debug.TrackErm = 0
+Debug.TrackErm.DumpCommands = 0
+Save the file and restart the game.
+
+
+
 
 
 I tried to stay faithful to the original mod, however this contains several changes from the original, key among them being a seperate Mithril acquisition system, experience system, and working without commanders if those wog options are turned off. The rest of the changes are as follows:
