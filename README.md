@@ -5,10 +5,16 @@ Note:
 
 The game may run much much slower with debugging on. To turn it off:
 
+
+
 Open heroes3.ini in your game folder (the one with h3era.exe).
+
 Find these two lines and set both to 0:
+
 Debug.TrackErm = 0
+
 Debug.TrackErm.DumpCommands = 0
+
 Save the file and restart the game.
 
 
