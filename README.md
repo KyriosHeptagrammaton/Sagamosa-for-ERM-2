@@ -6,6 +6,7 @@ Ports the Heroes 3 Wog mod Sagamosa to ERA 3
 I tried to stay faithful to the original mod, however this contains several changes from the original, key among them being a seperate Mithril acquisition system, experience system, and working without commanders if those wog options are turned off. The rest of the changes are as follows:
 
 **Added**
+
 Mithril income: only for human players, and only while WoG options 170 and 171 are both off.
 Each town you own gives 1 mithril on the first day of each week, from week 2.
 Each of your level 7 creatures that dies in battle gives 1 mithril.
@@ -20,6 +21,7 @@ Soulbinding: from level 16, each level lets the hero make one more artefact, goi
 Bombardier's look: his ballista is drawn as a bombard firing fireballs. It's only cosmetic.
 
 **Balance/Gameplay Changes**
+
 These will be the most controversial, but for one reason or another I found necissary.
 
 Forestry: Grove Masters can now path through forests as if they aren't there rather than clicking on each square in turn. 
@@ -57,6 +59,7 @@ Incantare: you cast the second spell by clicking the hero, because the game grey
 Spellforge: Spells cost at least 1 spell point. Spells can be named.
 
 **Small UX Fixes and Bug Fixes**
+
 Bone Fusion: the first click on Skeletons selects them as usual, and the second click opens the window. _
 Dark Ritual: the hero always keeps at least one stack.
 Summoning: a hero can't give his last army stack to the summoned stack.
@@ -72,6 +75,7 @@ Horsemaster: the horse uses the hero's backpack directly, and there's a Horse bu
 
 
 **Things that work differently because they were broken or didn't match their descriptions**
+
 Note: Some of these problems may have been bugs/wog limitations in Sagamosa, some may have been a result of porting it over.
 
 Many skills only ran on a human player's turn or after the first mouse move. They now work in every battle, including ones the computer starts against you:
